@@ -25,7 +25,5 @@
 		"principles",
 		"review",
 		"planning"
-	],
-	"skills": "./skills/",
-	"agents": "./agents/"
+	]
 }
