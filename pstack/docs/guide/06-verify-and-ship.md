@@ -101,6 +101,8 @@ Apps change and feature maps rot. Run this at least once a day, ideally from a s
 
 The [Opening a PR playbook](../../skills/poteto-mode/playbooks/opening-a-pr.md) works from a worktree, rebases the work into small ordered commits, cleans the diff, unslops the prose, and returns the PR link. Five narrow PRs beat one fat one, and stacked follow-ups beat a growing branch.
 
+Agents never write to trunk. Each change lands on its own `ai/<slug>` branch and reaches `main` only after a human asks for the merge and the verdict and checks pass on the current head. That keeps a review step between the agent's output and your code.
+
 ## Drive the PR to merge-ready with Babysit
 
 An open PR starts collecting blockers immediately. Checks fail, reviewers comment, trunk moves. Hand that churn to the [Babysit playbook](../../skills/poteto-mode/playbooks/babysit.md):
