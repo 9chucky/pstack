@@ -85,7 +85,9 @@ Read the leaf skill in full for any principle you apply. Each entry names when i
 
 **Just do it.** Use any MCP tool. Reversible work and external actions (team chat, ticket updates, kicking off evals) proceed without asking.
 
-**Always pause** for irreversible writes: force-push to shared branches, deploys, data deletion, customer messages.
+**Always pause** for irreversible writes: force-push to shared branches, deploys, data deletion, customer messages, and merges into trunk.
+
+**Never write to trunk directly.** Do not commit on `main` or `master`, and do not push to them. Every code change goes on its own branch (`ai/<slug>` or the user's named branch) and reaches trunk only through a reviewed pull request. A pre-commit guard that refuses commits on trunk is the right enforcement when the repo has one. If a repo has no guard, create the branch before the first commit anyway.
 
 **Session overrides:** "Don't stop" / "going to bed" / "run until done" / "be fully autonomous" → keep going.
 
